@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+
+metadata:
+  name: user-config
+
+data:
+  SPRING_PROFILES_ACTIVE: {{ .Values.user.config.SPRING_PROFILES_ACTIVE | quote }}
+  DB_HOST: {{ .Values.user.config.DB_HOST | quote }}
+  DB_NAME: {{ .Values.user.config.DB_NAME | quote }}

@@ -1,0 +1,42 @@
+product:
+  replicas: 1
+  image:
+    tag: latest
+  config:
+    SPRING_PROFILES_ACTIVE: dev
+    DB_HOST: mysql-dev
+    DB_NAME: products_db
+
+user:
+  replicas: 1
+  image:
+    tag: latest
+  config:
+    SPRING_PROFILES_ACTIVE: dev
+    DB_HOST: mysql-dev
+    DB_NAME: users_db
+
+order:
+  replicas: 1
+  image:
+    tag: latest
+  config:
+    SPRING_PROFILES_ACTIVE: dev
+    DB_HOST: mysql-dev
+    DB_NAME: orders_db
+
+payment:
+  replicas: 1
+  image:
+    tag: latest
+  config:
+    SPRING_PROFILES_ACTIVE: dev
+    DB_HOST: mysql-dev
+    DB_NAME: payments_db
+
+apiGateway:
+  replicas: 1
+  image:
+    tag: latest
+  config:
+    SPRING_PROFILES_ACTIVE: dev

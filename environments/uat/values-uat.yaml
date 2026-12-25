@@ -1,0 +1,42 @@
+product:
+  replicas: 2
+  image:
+    tag: latest
+  config:
+    SPRING_PROFILES_ACTIVE: uat
+    DB_HOST: mysql-uat
+    DB_NAME: products_db
+
+user:
+  replicas: 2
+  image:
+    tag: latest
+  config:
+    SPRING_PROFILES_ACTIVE: uat
+    DB_HOST: mysql-uat
+    DB_NAME: users_db
+
+order:
+  replicas: 2
+  image:
+    tag: latest
+  config:
+    SPRING_PROFILES_ACTIVE: uat
+    DB_HOST: mysql-uat
+    DB_NAME: orders_db
+
+payment:
+  replicas: 2
+  image:
+    tag: latest
+  config:
+    SPRING_PROFILES_ACTIVE: uat
+    DB_HOST: mysql-uat
+    DB_NAME: payments_db
+
+apiGateway:
+  replicas: 2
+  image:
+    tag: latest
+  config:
+    SPRING_PROFILES_ACTIVE: uat

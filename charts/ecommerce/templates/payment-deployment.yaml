@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: payment-service
+
+spec:
+  replicas: {{ .Values.payment.replicas }}
+
+  selector:
+    matchLabels:
+      app: payment-service
+
+  template:
+    metadata:
+      labels:
+        app: payment-service
+
+    spec:
+      containers:
+        - name: payment-service
+
+          image: "{{ .Values.payment.image.repository }}:{{ .Values.payment.image.tag }}"
+
+          ports:
+            - containerPort: {{ .Values.payment.port }}
+
+          envFrom:
+            - configMapRef:
+                name: payment-config
+            - secretRef:
+                name: payment-secret
