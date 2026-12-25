@@ -1,24 +1,24 @@
 product:
   replicas: 1
   image:
-    tag: ae3854123b159732603fb8387e41f89bc0464eb7
+    tag: 34ec5e7dfccc23dfdb87ffeebf86536be8ba60c2
 
 user:
   replicas: 1
   image:
-    tag: ae3854123b159732603fb8387e41f89bc0464eb7
+    tag: 34ec5e7dfccc23dfdb87ffeebf86536be8ba60c2
 
 order:
   replicas: 1
   image:
-    tag: ae3854123b159732603fb8387e41f89bc0464eb7
+    tag: 34ec5e7dfccc23dfdb87ffeebf86536be8ba60c2
 
 payment:
   replicas: 1
   image:
-    tag: ae3854123b159732603fb8387e41f89bc0464eb7
+    tag: 34ec5e7dfccc23dfdb87ffeebf86536be8ba60c2
 
 apiGateway:
   replicas: 1
   image:
-    tag: ae3854123b159732603fb8387e41f89bc0464eb7
+    tag: 34ec5e7dfccc23dfdb87ffeebf86536be8ba60c2
