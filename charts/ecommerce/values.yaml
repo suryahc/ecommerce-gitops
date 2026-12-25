@@ -1,64 +1,64 @@
-product:
-  replicas: 1
-  image:
-    repository: YOUR_DOCKERHUB_USERNAME/product-service
-    tag: latest
-  port: 8081
-  config:
-    SPRING_PROFILES_ACTIVE: dev
-    DB_HOST: mysql-dev
-    DB_NAME: products_db
-  secret:
-    DB_USERNAME: ""
-    DB_PASSWORD: ""
+    product:
+      replicas: 1
+      image:
+        repository: suryahc6362390644/product-service
+        tag: latest
+      port: 8081
+      config:
+        SPRING_PROFILES_ACTIVE: dev
+        DB_HOST: mysql-dev
+        DB_NAME: products_db
+      secret:
+        DB_USERNAME: ""
+        DB_PASSWORD: ""
 
-user:
-  replicas: 1
-  image:
-    repository: YOUR_DOCKERHUB_USERNAME/user-service
-    tag: latest
-  port: 8082
-  config:
-    SPRING_PROFILES_ACTIVE: dev
-    DB_HOST: mysql-dev
-    DB_NAME: users_db
-  secret:
-    DB_USERNAME: ""
-    DB_PASSWORD: ""
+    user:
+      replicas: 1
+      image:
+        repository: suryahc6362390644/user-service
+        tag: latest
+      port: 8082
+      config:
+        SPRING_PROFILES_ACTIVE: dev
+        DB_HOST: mysql-dev
+        DB_NAME: users_db
+      secret:
+        DB_USERNAME: ""
+        DB_PASSWORD: ""
 
-order:
-  replicas: 1
-  image:
-    repository: YOUR_DOCKERHUB_USERNAME/order-service
-    tag: latest
-  port: 8083
-  config:
-    SPRING_PROFILES_ACTIVE: dev
-    DB_HOST: mysql-dev
-    DB_NAME: orders_db
-  secret:
-    DB_USERNAME: ""
-    DB_PASSWORD: ""
+    order:
+      replicas: 1
+      image:
+        repository: suryahc6362390644/order-service
+        tag: latest
+      port: 8083
+      config:
+        SPRING_PROFILES_ACTIVE: dev
+        DB_HOST: mysql-dev
+        DB_NAME: orders_db
+      secret:
+        DB_USERNAME: ""
+        DB_PASSWORD: ""
 
-payment:
-  replicas: 1
-  image:
-    repository: YOUR_DOCKERHUB_USERNAME/payment-service
-    tag: latest
-  port: 8084
-  config:
-    SPRING_PROFILES_ACTIVE: dev
-    DB_HOST: mysql-dev
-    DB_NAME: payments_db
-  secret:
-    DB_USERNAME: ""
-    DB_PASSWORD: ""
+    payment:
+      replicas: 1
+      image:
+        repository: suryahc6362390644/payment-service
+        tag: latest
+      port: 8084
+      config:
+        SPRING_PROFILES_ACTIVE: dev
+        DB_HOST: mysql-dev
+        DB_NAME: payments_db
+      secret:
+        DB_USERNAME: ""
+        DB_PASSWORD: ""
 
-apiGateway:
-  replicas: 1
-  image:
-    repository: YOUR_DOCKERHUB_USERNAME/api-gateway
-    tag: latest
-  port: 8080
-  config:
-    SPRING_PROFILES_ACTIVE: dev
+    apiGateway:
+      replicas: 1
+      image:
+        repository: suryahc6362390644/api-gateway
+        tag: latest
+      port: 8080
+      config:
+        SPRING_PROFILES_ACTIVE: dev
