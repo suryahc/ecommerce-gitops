@@ -1,7 +1,7 @@
     product:
       replicas: 1
       image:
-        repository: suryahc6362390644/product-service
+        repository: suryahc6362390644/product-service:d2857146ba5296db4f2b63e50f626b11ca3ad7c3
         tag: latest
       port: 8081
       config:
@@ -15,7 +15,7 @@
     user:
       replicas: 1
       image:
-        repository: suryahc6362390644/user-service
+        repository: suryahc6362390644/user-service:d2857146ba5296db4f2b63e50f626b11ca3ad7c3
         tag: latest
       port: 8082
       config:
@@ -29,7 +29,7 @@
     order:
       replicas: 1
       image:
-        repository: suryahc6362390644/order-service
+        repository: suryahc6362390644/order-service:d2857146ba5296db4f2b63e50f626b11ca3ad7c3
         tag: latest
       port: 8083
       config:
@@ -43,7 +43,7 @@
     payment:
       replicas: 1
       image:
-        repository: suryahc6362390644/payment-service
+        repository: suryahc6362390644/payment-service:d2857146ba5296db4f2b63e50f626b11ca3ad7c3
         tag: latest
       port: 8084
       config:
@@ -57,7 +57,7 @@
     apiGateway:
       replicas: 1
       image:
-        repository: suryahc6362390644/api-gateway
+        repository: suryahc6362390644/api-gateway:d2857146ba5296db4f2b63e50f626b11ca3ad7c3
         tag: latest
       port: 8080
       config:
