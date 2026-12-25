@@ -2,7 +2,7 @@
       replicas: 1
       image:
         repository: suryahc6362390644/product-service
-        tag: d2857146ba5296db4f2b63e50f626b11ca3ad7c3
+        tag: ae3854123b159732603fb8387e41f89bc0464eb7
       port: 8081
       config:
         SPRING_PROFILES_ACTIVE: dev
@@ -16,7 +16,7 @@
       replicas: 1
       image:
         repository: suryahc6362390644/user-service
-        tag: d2857146ba5296db4f2b63e50f626b11ca3ad7c3
+        tag: ae3854123b159732603fb8387e41f89bc0464eb7
       port: 8082
       config:
         SPRING_PROFILES_ACTIVE: dev
@@ -30,7 +30,7 @@
       replicas: 1
       image:
         repository: suryahc6362390644/order-service
-        tag: d2857146ba5296db4f2b63e50f626b11ca3ad7c3
+        tag: ae3854123b159732603fb8387e41f89bc0464eb7
       port: 8083
       config:
         SPRING_PROFILES_ACTIVE: dev
@@ -44,7 +44,7 @@
       replicas: 1
       image:
         repository: suryahc6362390644/payment-service
-        tag: d2857146ba5296db4f2b63e50f626b11ca3ad7c3
+        tag: ae3854123b159732603fb8387e41f89bc0464eb7
       port: 8084
       config:
         SPRING_PROFILES_ACTIVE: dev
@@ -58,7 +58,7 @@
       replicas: 1
       image:
         repository: suryahc6362390644/api-gateway
-        tag: d2857146ba5296db4f2b63e50f626b11ca3ad7c3
+        tag: ae3854123b159732603fb8387e41f89bc0464eb7
       port: 8080
       config:
         SPRING_PROFILES_ACTIVE: dev
